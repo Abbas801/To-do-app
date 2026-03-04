@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard - Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Todo Dashboard</h2>
+  <div>
+    <span id="userEmail"></span>
+    <button onclick="logout()">Logout</button>
+  </div>
+</header>
+
+<div class="dashboard">
+
+  <div class="task-form">
+    <input type="text" id="taskTitle" placeholder="Task Title">
+    <textarea id="description" placeholder="Task Description"></textarea>
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+  <div id="taskList" class="task-list"></div>
+
+</div>
+
+<script src="storage.js"></script>
+<script src="dashbord.js"></script>
+</body>
+</html>
